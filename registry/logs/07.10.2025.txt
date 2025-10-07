@@ -1,0 +1,4 @@
+10:07:41 bd90a10a-a955-476d-a399-090906d24294 COUNT_BASED  credits=10 dayType=WEEKEND ===ВІДМОВА===
+10:07:49 89a8de46-8b8b-4fbd-aff7-574f53db7f82 TIME_BASED  dayType=WORKDAY ===УСПІШНО===
+10:07:55 9af573b1-5891-4043-ac34-d03453c434bb COUNT_BASED  credits=9 dayType=WORKDAY ===УСПІШНО===
+10:08:02 bba7f9a6-2eb0-4e85-9efb-e730197cf108 SEASON  ===УСПІШНО===
